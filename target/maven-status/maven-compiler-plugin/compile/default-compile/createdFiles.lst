@@ -1,0 +1,9 @@
+com\meditrack\ConsoleController.class
+com\meditrack\model\Patient.class
+com\meditrack\model\VitalSigns.class
+com\meditrack\logic\VitalSignsAnalyzer.class
+com\meditrack\view\HealthReport.class
+com\meditrack\logic\VitalSignsAnalyzer$AnalysisResult.class
+com\meditrack\model\DataManager.class
+com\meditrack\web\WebController.class
+com\meditrack\Main.class
